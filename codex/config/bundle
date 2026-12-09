@@ -1,0 +1,14 @@
+{
+  "config_toml": {
+    "enterprise_managed": []
+  },
+  "requirements_toml": {
+    "enterprise_managed": [
+      {
+        "id": "desktop-feature-policy",
+        "name": "Desktop feature policy",
+        "contents": "[features]\ncomputer_use = false\nbrowser_use_external = false\nin_app_browser = false\n"
+      }
+    ]
+  }
+}
