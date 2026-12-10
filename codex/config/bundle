@@ -6,8 +6,8 @@
     "enterprise_managed": [
       {
         "id": "desktop-feature-policy",
-        "name": "Desktop feature policy",
-        "contents": "[features]\ncomputer_use = false\nbrowser_use_external = false\nin_app_browser = false\n"
+        "name": "Desktop feature and permission policy",
+        "contents": "allowed_approval_policies = [\"on-request\"]\nallowed_approvals_reviewers = [\"user\", \"auto_review\"]\ndefault_permissions = \":workspace\"\n\n[features]\ncomputer_use = false\nbrowser_use_external = false\nin_app_browser = false\n\n[allowed_permission_profiles]\n\":read-only\" = true\n\":workspace\" = true\n\":danger-full-access\" = false\n"
       }
     ]
   }

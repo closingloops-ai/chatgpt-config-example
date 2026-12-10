@@ -1,6 +1,6 @@
 # ChatGPT desktop configuration example
 
-This example contains a Codex configuration bundle for a public HTTPS endpoint. It disables native computer use, external browser use, and the in-app browser.
+This example contains a Codex configuration bundle for a public HTTPS endpoint. It disables native computer use, external browser use, and the in-app browser. It also limits approvals to `on-request` with user or automatic review, and allows only the `:read-only` and `:workspace` permission profiles, with `:workspace` as the default. The permission profile settings need Codex 0.138.0 or later.
 
 ## Publish the bundle
 
